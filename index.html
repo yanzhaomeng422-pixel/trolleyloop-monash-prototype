@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TrolleyLoop Monash MVP</title>
+    <meta
+      name="description"
+      content="TrolleyLoop Monash prototype for a QR trolley deposit, return, and reward system."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-shell topbar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="TrolleyLoop Monash home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 80 66" role="img">
+            <path d="M7 8h11l9 35h33l8-24H24" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M29 18h34M31 29h27M34 40h20M25 18l33 25" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="32" cy="55" r="5" fill="currentColor"/>
+            <circle cx="57" cy="55" r="5" fill="currentColor"/>
+            <path d="M26 63c7-6 16-5 23-9 4-2 9-1 13 1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>
+          <strong>TrolleyLoop</strong>
+          <small>MONASH</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#how">How it Works</a>
+        <a href="#mvp">MVP</a>
+        <a href="#pilot">Pilot</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button button-dark" href="#prototype">
+        Try the Prototype
+        <span aria-hidden="true">-></span>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="site-shell hero-grid" id="about">
+        <div class="hero-copy">
+          <h1>
+            RETURN<span class="dot green">.</span><br>
+            EARN<span class="dot orange">.</span><br>
+            BRING TROLLEYS BACK<span class="dot purple">.</span>
+          </h1>
+          <p>
+            Take a trolley for just $100 refundable deposit. Return it to any
+            Return &amp; Earn point and get $3 back. Flexible return points.
+            Fair rewards. Cleaner shared spaces.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#prototype">
+              Try the Prototype
+              <span aria-hidden="true">-></span>
+            </a>
+            <a class="button button-light" href="#mvp">
+              <span class="play-icon" aria-hidden="true"></span>
+              Watch the MVP in Action
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="TrolleyLoop QR trolley tag concept">
+          <div class="trolley-photo">
+            <div class="handle">TrolleyLoop</div>
+            <div class="wire-grid" aria-hidden="true"></div>
+            <div class="tag-card">
+              <span>TrolleyLoop</span>
+              <div class="mini-qr" data-qr data-size="120" aria-label="QR tag linking to this prototype"></div>
+            </div>
+          </div>
+          <aside class="price-card" aria-label="Deposit and reward information">
+            <strong>$100</strong>
+            <span>Refundable deposit</span>
+            <small>When you take a trolley</small>
+            <hr>
+            <strong class="orange-text">$3</strong>
+            <span>Reward per return</span>
+            <small>Instantly confirmed</small>
+          </aside>
+        </div>
+      </section>
+
+      <section class="site-shell content-grid">
+        <div class="panel process-panel" id="how">
+          <h2>How It Works</h2>
+          <div class="step-grid">
+            <article class="step-card">
+              <b class="step-number green-bg">1</b>
+              <span class="step-icon trolley-icon" aria-hidden="true"></span>
+              <h3>Take a trolley</h3>
+              <p>Scan the QR trolley tag and pay $100 deposit.</p>
+            </article>
+            <article class="step-card">
+              <b class="step-number blue-bg">2</b>
+              <span class="step-icon gate-icon" aria-hidden="true"></span>
+              <h3>Move through store</h3>
+              <p>Exit scan point records trolley leaving store.</p>
+            </article>
+            <article class="step-card">
+              <b class="step-number orange-bg">3</b>
+              <span class="step-icon return-icon" aria-hidden="true"></span>
+              <h3>Return &amp; scan</h3>
+              <p>Bring trolley to any Return &amp; Earn station.</p>
+            </article>
+            <article class="step-card">
+              <b class="step-number yellow-bg">4</b>
+              <span class="step-icon coin-icon" aria-hidden="true">$</span>
+              <h3>Get rewarded</h3>
+              <p>Receive $3 reward confirmation on screen.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="panel mvp-panel" id="mvp">
+          <h2>MVP Components</h2>
+          <div class="component-grid">
+            <article class="component">
+              <span class="component-icon green-bg">QR</span>
+              <div>
+                <h3>QR trolley tag</h3>
+                <p>Links trolley ID to deposit hold and return status.</p>
+              </div>
+            </article>
+            <article class="component">
+              <span class="component-icon blue-bg">EX</span>
+              <div>
+                <h3>Exit scan point</h3>
+                <p>Makes trolley movement visible before it leaves store.</p>
+              </div>
+            </article>
+            <article class="component">
+              <span class="component-icon orange-bg">PIN</span>
+              <div>
+                <h3>Return &amp; Earn station</h3>
+                <p>Community point where users return and scan.</p>
+              </div>
+            </article>
+            <article class="component">
+              <span class="component-icon yellow-bg">$</span>
+              <div>
+                <h3>Refund/reward screen</h3>
+                <p>Shows $100 release and $3 reward confirmation.</p>
+              </div>
+            </article>
+            <article class="component">
+              <span class="component-icon pink-bg">DB</span>
+              <div>
+                <h3>Operator dashboard</h3>
+                <p>Basic data: exits, returns, overdue trolleys, locations.</p>
+              </div>
+            </article>
+            <article class="component">
+              <span class="component-icon purple-bg">FA</span>
+              <div>
+                <h3>Fairness alternative</h3>
+                <p>Subsidised delivery pathway for users who cannot hold $100.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="qr-panel" aria-label="Scan to view prototype">
+          <h2>Scan To View<br>Prototype</h2>
+          <div class="large-qr" data-qr data-size="210"></div>
+          <p>Scan with your phone to try the interactive prototype.</p>
+          <a href="qr-poster.html" class="poster-link">Open QR poster</a>
+        </aside>
+      </section>
+
+      <section class="site-shell why-panel" id="pilot">
+        <h2>Why This<br>Matters</h2>
+        <article>
+          <span class="why-icon green-bg">LEAF</span>
+          <div>
+            <h3>Fewer lost trolleys</h3>
+            <p>Visible tracking and return points reduce trolley loss and clutter.</p>
+          </div>
+        </article>
+        <article>
+          <span class="why-icon blue-bg">CITY</span>
+          <div>
+            <h3>Cleaner public space</h3>
+            <p>Less trolley litter means tidier streets and better community experience.</p>
+          </div>
+        </article>
+        <article>
+          <span class="why-icon orange-bg">CART</span>
+          <div>
+            <h3>Better for supermarkets</h3>
+            <p>Lower replacement costs, improved operations and happier customers.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="site-shell prototype-section" id="prototype">
+        <div class="prototype-copy">
+          <p class="eyebrow">Interactive MVP</p>
+          <h2>Prototype Flow</h2>
+          <p>
+            This demo simulates the core service journey: scan a trolley,
+            register store exit, return at a community point, and confirm the
+            reward. It is designed for a quick presentation walkthrough.
+          </p>
+        </div>
+        <div class="prototype-app">
+          <div class="phone">
+            <div class="phone-top">
+              <span>TrolleyLoop</span>
+              <b id="appStatus">Ready</b>
+            </div>
+            <div class="phone-screen">
+              <div class="balance-card">
+                <small>Deposit hold</small>
+                <strong id="depositAmount">$0</strong>
+              </div>
+              <div class="balance-card reward">
+                <small>Reward earned</small>
+                <strong id="rewardAmount">$0</strong>
+              </div>
+              <div class="scan-window" id="scanWindow">
+                <div class="scan-line"></div>
+                <span id="scanLabel">Scan trolley tag</span>
+              </div>
+              <ol class="event-log" id="eventLog" aria-live="polite"></ol>
+            </div>
+            <div class="app-controls">
+              <button type="button" class="button button-dark" data-action="scan-trolley">Scan Trolley</button>
+              <button type="button" class="button button-light" data-action="exit-store">Exit Scan</button>
+              <button type="button" class="button button-light" data-action="return-trolley">Return &amp; Earn</button>
+              <button type="button" class="reset-button" data-action="reset">Reset</button>
+            </div>
+          </div>
+          <div class="dashboard">
+            <h3>Operator Dashboard</h3>
+            <dl>
+              <div><dt>Active holds</dt><dd id="dashHolds">0</dd></div>
+              <div><dt>Exited store</dt><dd id="dashExits">0</dd></div>
+              <div><dt>Returned</dt><dd id="dashReturns">0</dd></div>
+              <div><dt>Overdue</dt><dd id="dashOverdue">0</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="site-shell footer-inner">
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 66">
+              <path d="M7 8h11l9 35h33l8-24H24" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M29 18h34M31 29h27M34 40h20M25 18l33 25" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="32" cy="55" r="5" fill="currentColor"/>
+              <circle cx="57" cy="55" r="5" fill="currentColor"/>
+            </svg>
+          </span>
+          <span>
+            <strong>TrolleyLoop</strong>
+            <small>MONASH</small>
+          </span>
+        </a>
+        <p>TrolleyLoop Monash is a student service-design project exploring smarter trolley return systems for a cleaner, fairer community.</p>
+        <nav aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#how">How It Works</a>
+          <a href="#mvp">MVP</a>
+          <a href="#pilot">Pilot</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <small>© 2026 TrolleyLoop Monash</small>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
